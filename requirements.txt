@@ -1,0 +1,7 @@
+streamlit
+langchain
+chromadb
+sentence-transformers
+PyMuPDF
+huggingface_hub
+openai
